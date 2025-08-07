@@ -55,8 +55,8 @@
 }
 
 .navbar-link:hover {
-  color: #667eea;
-  background: rgba(102, 126, 234, 0.1);
+  color: var(--accent-color);
+  background: var(--card-hover);
   transform: translateY(-2px);
 }
 
@@ -67,7 +67,7 @@
   left: 50%;
   width: 0;
   height: 2px;
-  background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+  background: var(--primary-gradient);
   transition: all 0.3s ease;
   transform: translateX(-50%);
 }

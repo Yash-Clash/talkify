@@ -103,12 +103,12 @@
 .btn-primary {
   background: var(--primary-gradient);
   color: #fff;
-  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  box-shadow: 0 4px 15px rgba(255, 122, 122, 0.4);
 }
 
 .btn-primary:hover {
   transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  box-shadow: 0 6px 20px rgba(255, 122, 122, 0.6);
 }
 
 .btn-secondary {
@@ -118,8 +118,8 @@
 }
 
 .btn-secondary:hover {
-  background: var(--card-bg);
-  border-color: var(--border-color);
+  background: var(--card-hover);
+  border-color: var(--accent-color);
   transform: translateY(-3px);
 }
 
@@ -162,16 +162,16 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.4),
+    rgba(255, 122, 122, 0.4),
     transparent
   );
 }
 
 .feature-card:hover {
   transform: translateY(-8px) scale(1.02);
-  background: rgba(255, 255, 255, 0.15);
-  border-color: rgba(255, 255, 255, 0.3);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  background: var(--card-hover);
+  border-color: rgba(255, 122, 122, 0.4);
+  box-shadow: 0 20px 40px var(--shadow), 0 0 0 1px rgba(255, 122, 122, 0.2);
 }
 
 .feature-icon {
